@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.zeusvip.app/c/0b5cb85282b893ab-pvp.lua"))()
